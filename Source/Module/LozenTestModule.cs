@@ -1,5 +1,4 @@
-﻿
-using Celeste.Mod.LozenTestMod.Utils;
+﻿global using Celeste.Mod.LozenTestMod.Utils;
 
 namespace Celeste.Mod.LozenTestMod.Module;
 
